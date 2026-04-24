@@ -6,7 +6,7 @@ After consuming your limits of a plan, such as the 5 hour interval for Codex, it
 
 This is an ACP proxy script that sits in front of an ACP agent such as `codex-acp` or Claude Code and adds a local `/delay` command without sending the scheduling turn to the backend immediately.
 
-The proxy is [scripts/delay_acp_proxy.py](./scripts/delay_acp_proxy.py:1). It speaks ACP to Zed on stdin/stdout, launches a backend ACP agent as a child process, augments the advertised slash commands with `delay`, and intercepts:
+The proxy is [scripts/delay_acp_proxy.py](./scripts/delay_acp_proxy.py). It speaks ACP to Zed on stdin/stdout, launches a backend ACP agent as a child process, augments the advertised slash commands with `delay`, and intercepts:
 
 ```text
 /delay 30m message goes here
